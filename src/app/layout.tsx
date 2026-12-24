@@ -17,11 +17,6 @@ const organizationJsonLd = {
   email: 'hello@ascellastudios.com',
   slogan: 'Software, built carefully',
   description: DESCRIPTION,
-  parentOrganization: {
-    '@type': 'Organization',
-    name: 'Frontier Forge Technologies',
-    url: 'https://frontierforge.tech',
-  },
   telephone: '+1-920-941-4455',
   address: {
     '@type': 'PostalAddress',
@@ -84,9 +79,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body
-        className={`${GeistSans.variable} ${GeistMono.variable} antialiased min-h-screen flex flex-col`}
+        className="antialiased min-h-screen flex flex-col"
       >
         <script
           type="application/ld+json"

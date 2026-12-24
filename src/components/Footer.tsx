@@ -38,7 +38,7 @@ export default function Footer() {
             <Logo size={24} />
             <p className="text-foreground/60 mt-3 text-sm">Software, built carefully.</p>
             <p className="text-foreground/60 mt-4 text-sm">
-              A{' '}
+              The consumer apps studio of{' '}
               <a
                 href={FFT_URL}
                 target="_blank"
@@ -46,8 +46,7 @@ export default function Footer() {
                 className="text-foreground/80 underline decoration-border underline-offset-4 hover:text-accent hover:decoration-current transition-colors"
               >
                 Frontier Forge Technologies
-              </a>{' '}
-              company
+              </a>
             </p>
             <div className="flex gap-4 mt-5">
               {socialLinks.map((item) => (

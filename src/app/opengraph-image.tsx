@@ -9,9 +9,12 @@ export const size = {
 };
 export const contentType = 'image/png';
 
+const geist = (weight: 'Regular' | 'Bold') =>
+  readFileSync(join(process.cwd(), `node_modules/geist/dist/fonts/geist-sans/Geist-${weight}.ttf`));
+
 export default async function Image() {
-  const mark = `data:image/png;base64,${readFileSync(
-    join(process.cwd(), 'public/brand/ascella-mark.png')
+  const mark = `data:image/svg+xml;base64,${readFileSync(
+    join(process.cwd(), 'public/brand/ascella-mark.svg')
   ).toString('base64')}`;
 
   return new ImageResponse(
@@ -25,7 +28,7 @@ export default async function Image() {
           flexDirection: 'column',
           justifyContent: 'space-between',
           padding: '72px 88px',
-          fontFamily: 'system-ui, sans-serif',
+          fontFamily: 'Geist',
           borderTop: '8px solid #38BDF8',
         }}
       >
@@ -45,14 +48,18 @@ export default async function Image() {
           </span>
         </div>
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '22px', color: '#64748B' }}>
-          <span>A Frontier Forge Technologies company</span>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '22px', color: '#94A3B8' }}>
+          <span>The consumer apps studio of Frontier Forge Technologies</span>
           <span>ascellastudios.com</span>
         </div>
       </div>
     ),
     {
       ...size,
+      fonts: [
+        { name: 'Geist', data: geist('Regular'), weight: 400, style: 'normal' },
+        { name: 'Geist', data: geist('Bold'), weight: 700, style: 'normal' },
+      ],
     }
   );
 }

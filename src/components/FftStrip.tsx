@@ -10,7 +10,7 @@ export default function FftStrip() {
       <Container size="md">
         <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-center md:text-left">
           <div className="shrink-0 rounded-2xl bg-[#0A0F1E] p-5 dark:bg-transparent dark:p-0">
-            <Image src="/fft-anvil-mark.webp" alt="" width={520} height={267} className="w-36 md:w-44 h-auto opacity-90" />
+            <Image src="/brand/fft-badge.svg" alt="" width={112} height={128} className="w-20 md:w-24 h-auto" />
           </div>
           <div className="flex-1">
             <h2 id="fft-title" className="text-2xl md:text-3xl font-bold text-foreground tracking-tight">

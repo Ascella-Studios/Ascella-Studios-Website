@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 const family = [
   {
     name: 'Frontier Forge Technologies',
-    role: 'Parent company',
-    description: 'Builds AI agents, automation and internal tools that run a business.',
+    role: 'AI agents and automation',
+    description: 'Builds the systems that run a business, from AI agents to internal tools.',
     href: FFT_URL,
   },
   {
