@@ -195,7 +195,7 @@ export default function SolutionsPage() {
             <a href={FFT_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
               Frontier Forge Technologies
             </a>
-            , our parent company.
+            , which Ascella is part of.
           </p>
         </Container>
       </section>

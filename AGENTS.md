@@ -4,7 +4,9 @@
 ascella-studios-website
 
 ## Purpose
-Marketing website for Ascella Studios — an independent, one-person app studio making small, carefully built apps for everyday life.
+Marketing website for Ascella Studios — the consumer apps studio of Frontier Forge Technologies. It shows the studio's own apps and sells Ascella Solutions (websites, custom software and consulting for small businesses and founders).
+
+Brand rules: `Ascella Studios/Branding/01 Guidelines` in the FFT SharePoint. Tagline: "Software, built carefully". Don't call Ascella a subsidiary, or FFT its parent company.
 
 ## Repository
 Ascella-Studios/Ascella-Studios-Website

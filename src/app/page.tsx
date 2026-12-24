@@ -23,11 +23,10 @@ export default function Home() {
           <div className="grid lg:grid-cols-12 gap-14 items-center">
             <div className="lg:col-span-6">
               <p className="text-sm text-foreground/60 mb-6">
-                Ascella Studios &middot; a{' '}
+                Part of{' '}
                 <a href={FFT_URL} target="_blank" rel="noopener noreferrer" className="text-foreground/80 hover:text-accent underline decoration-border underline-offset-4">
                   Frontier Forge Technologies
-                </a>{' '}
-                company
+                </a>
               </p>
               <h1 className="text-4xl md:text-6xl font-bold text-foreground tracking-tight leading-[1.05]">
                 Software for everyday life, made in Wisconsin.
