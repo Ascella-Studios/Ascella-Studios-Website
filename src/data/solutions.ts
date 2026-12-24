@@ -129,6 +129,6 @@ export const faqs = [
   },
   {
     q: 'What’s the difference between Ascella Solutions and Frontier Forge?',
-    a: 'Ascella builds the software your customers use: websites, web apps, SaaS and mobile apps. Our parent company, Frontier Forge Technologies, builds the systems that run your business behind the scenes: AI agents, automation and internal tools. I’ll point you to the right one.',
+    a: 'Ascella builds the software your customers use: websites, web apps, SaaS and mobile apps. Frontier Forge Technologies, which Ascella is part of, builds the systems that run your business behind the scenes: AI agents, automation and internal tools. I’ll point you to the right one.',
   },
 ];
